@@ -1,0 +1,8 @@
+plantvillage dataset/
+__pycache__/
+
+*.h5
+*.pkl
+
+data/
+*.npy

@@ -1,0 +1,86 @@
+{
+  "plant": {
+    "Apple": 0,
+    "Blueberry": 1,
+    "Cherry_(including_sour)": 2,
+    "Corn_(maize)": 3,
+    "Grape": 4,
+    "Orange": 5,
+    "Peach": 6,
+    "Pepper,_bell": 7,
+    "Potato": 8,
+    "Raspberry": 9,
+    "Soybean": 10,
+    "Squash": 11,
+    "Strawberry": 12,
+    "Tomato": 13
+  },
+  "disease_by_plant": {
+    "Apple": {
+      "Apple_scab": 0,
+      "Black_rot": 1,
+      "Cedar_apple_rust": 2,
+      "healthy": 3
+    },
+    "Blueberry": {
+      "healthy": 0
+    },
+    "Cherry_(including_sour)": {
+      "Powdery_mildew": 0,
+      "healthy": 1
+    },
+    "Corn_(maize)": {
+      "Cercospora_leaf_spot Gray_leaf_spot": 0,
+      "Common_rust_": 1,
+      "Northern_Leaf_Blight": 2,
+      "healthy": 3
+    },
+    "Grape": {
+      "Black_rot": 0,
+      "Esca_(Black_Measles)": 1,
+      "Leaf_blight_(Isariopsis_Leaf_Spot)": 2,
+      "healthy": 3
+    },
+    "Orange": {
+      "Haunglongbing_(Citrus_greening)": 0
+    },
+    "Peach": {
+      "Bacterial_spot": 0,
+      "healthy": 1
+    },
+    "Pepper,_bell": {
+      "Bacterial_spot": 0,
+      "healthy": 1
+    },
+    "Potato": {
+      "Early_blight": 0,
+      "Late_blight": 1,
+      "healthy": 2
+    },
+    "Raspberry": {
+      "healthy": 0
+    },
+    "Soybean": {
+      "healthy": 0
+    },
+    "Squash": {
+      "Powdery_mildew": 0
+    },
+    "Strawberry": {
+      "Leaf_scorch": 0,
+      "healthy": 1
+    },
+    "Tomato": {
+      "Bacterial_spot": 0,
+      "Early_blight": 1,
+      "Late_blight": 2,
+      "Leaf_Mold": 3,
+      "Septoria_leaf_spot": 4,
+      "Spider_mites Two-spotted_spider_mite": 5,
+      "Target_Spot": 6,
+      "Tomato_Yellow_Leaf_Curl_Virus": 7,
+      "Tomato_mosaic_virus": 8,
+      "healthy": 9
+    }
+  }
+}
